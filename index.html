@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/plat-kendaraan/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plat Kendaraan</title>
+    <script type="module" crossorigin src="/plat-kendaraan/assets/index-BUivddad.js"></script>
+    <link rel="stylesheet" crossorigin href="/plat-kendaraan/assets/index-BS880-Xa.css">
+  </head>
+  <body class="bg-gray-50 min-h-screen">
+    <div id="app" class="mx-auto max-w-md px-4 py-10">
+      <h1 class="text-2xl font-semibold text-gray-800">Analisa Plat Kendaraan</h1>
+      <p class="mt-1 text-gray-500">
+        Masukkan plat lengkap (contoh: B1444BUL), atau cuma kode wilayahnya
+        aja kalau mau cek arti kode tanpa nomor polisi (contoh: B, atau WAS).
+      </p>
+
+      <div class="mt-4 flex gap-2">
+        <input
+          class="flex-1 rounded-md border-2 border-black px-3 py-2 uppercase focus:outline-none"
+          type="text"
+          name="plat"
+          id="plat"
+          placeholder="B 1444 BUL"
+        />
+        <button
+          class="rounded-md bg-gray-600 px-4 py-2 font-medium text-white hover:bg-gray-700"
+          id="button-analisa"
+        >
+          Analisa
+        </button>
+      </div>
+
+      <div id="hasil"></div>
+    </div>
+  </body>
+</html>
